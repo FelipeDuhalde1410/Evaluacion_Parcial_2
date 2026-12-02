@@ -1,0 +1,11 @@
+cl\duoc\librovivo\App.class
+cl\duoc\librovivo\Launcher.class
+cl\duoc\librovivo\model\Reservable.class
+cl\duoc\librovivo\controller\MainController.class
+cl\duoc\librovivo\model\Material.class
+cl\duoc\librovivo\model\AudioLibro.class
+cl\duoc\librovivo\repository\GsonMaterialDao.class
+cl\duoc\librovivo\repository\MaterialDao.class
+cl\duoc\librovivo\repository\MaterialRepository.class
+cl\duoc\librovivo\repository\PersistenciaException.class
+cl\duoc\librovivo\model\Libro.class
